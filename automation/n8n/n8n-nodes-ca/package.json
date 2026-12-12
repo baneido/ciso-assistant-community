@@ -44,7 +44,7 @@
     "@types/node": "^22.16.5",
     "@typescript-eslint/parser": "^8.37.0",
     "eslint": "^9.31.0",
-    "eslint-plugin-n8n-nodes-base": "^1.16.3",
+    "eslint-plugin-n8n-nodes-base": "^1.16.7",
     "gulp": "^5.0.1",
     "n8n-workflow": "^1.120.6",
     "prettier": "^3.6.2",
